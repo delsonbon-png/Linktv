@@ -1,12 +1,4 @@
 {
-  "updated_at": "2026-12-07T13:52:41.251Z",
-  "videos": [
-    {
-      "name": "Natal_Nunes_Rocha_TV.mp4",
-      "path": "videos/Natal_Nunes_Rocha_TV.mp4",
-      "sha": "73f56923c61f245bdc073b8e8d48b597492191e8",
-      "download_url": "https://raw.githubusercontent.com/delsonbon-png/Linktv/main/videos/Natal_Nunes_Rocha_TV.mp4",
-      "size": 12767341
-    }
-  ]
+  "updated_at": "2026-12-07T20:42:44.297Z",
+  "videos": []
 }
